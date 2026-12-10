@@ -63,6 +63,20 @@ footer{text-align:center;color:var(--muted);padding:3rem 1rem 2.5rem;font-size:.
 .member img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
 .member div{padding:1rem 1.2rem 1.3rem}
 .member h3{font-family:var(--serif);font-size:1.5rem;margin:0 0 .5rem}
+.org{display:flex;flex-direction:column;align-items:center}
+.lvl{display:flex;justify-content:center;width:100%}
+.vl{width:3px;height:30px;background:var(--gold)}
+.org .members{width:100%;border-top:3px solid var(--gold);padding-top:1rem;margin-top:0;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem}.org .members .pc h3{font-size:1.02rem}.org .members .pc .desc{font-size:.82rem}
+.pc{margin:0;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;text-align:center}
+.lvl .pc{width:min(300px,100%)}
+.pc img,.pc .ph{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+.pc .ph{display:flex;align-items:center;justify-content:center;background:var(--navy);color:var(--gold);font:700 3rem Georgia,serif}
+.pc figcaption{padding:.8rem .9rem 1.1rem}
+.pc h3{margin:0 0 .2rem;font:700 1.2rem Georgia,serif}
+.pc .role{margin:0 0 .5rem;color:#8a6d2f;font-weight:600;font-size:.95rem}
+.pc .desc{margin:0;color:var(--muted);font-size:.9rem;line-height:1.45}
+@media (prefers-color-scheme:dark){.pc .role{color:var(--gold)}}
+.att{margin-top:1rem;border:2px dashed var(--gold);border-radius:10px;padding:2rem 1rem;text-align:center;color:var(--muted)}
 </style>
 </head>
 <body>
@@ -75,7 +89,7 @@ footer{text-align:center;color:var(--muted);padding:3rem 1rem 2.5rem;font-size:.
   <a class="btn ghost" style="margin-top:.6rem" href="test.html">Passer les tests de la semaine</a>
 </header>
 <nav aria-label="Navigation principale">
-  <a href="#activites">Activités</a><a href="#emploi">Emploi du temps</a><a href="#visio">Rendez-vous</a><a href="#membres">Membres</a><a href="test.html">Tests</a><a href="#rejoindre">Rejoindre</a>
+  <a href="#activites">Activités</a><a href="#emploi">Emploi du temps</a><a href="#visio">Rendez-vous</a><a href="#organigramme">Organigramme</a><a href="test.html">Tests</a><a href="#rejoindre">Rejoindre</a>
 </nav>
 
 <main>
@@ -111,10 +125,23 @@ footer{text-align:center;color:var(--muted);padding:3rem 1rem 2.5rem;font-size:.
   <a class="btn" href="test.html">Accéder aux tests</a>
 </section>
 
-<section id="membres">
-  <h2>Les membres</h2>
-  <p class="lead">Les membres du groupe.</p>
-  <div class="members"><figure class="member" style="margin:0"><img src="membre-1.jpg" alt="Photo de Mr. Raoul F."><div><h3>Mr. Raoul F.</h3></div></figure><figure class="member" style="margin:0"><img src="membre-2.jpg" alt="Photo de Mr. Douin Cédric"><div><h3>Mr. Douin Cédric</h3></div></figure><figure class="member" style="margin:0"><img src="membre-3.jpg" alt="Photo de Mr. Jean Aimé"><div><h3>Mr. Jean Aimé</h3></div></figure><figure class="member" style="margin:0"><img src="membre-4.jpg" alt="Photo de Mr. Aziz"><div><h3>Mr. Aziz</h3></div></figure><figure class="member" style="margin:0"><img src="membre-5.jpg" alt="Photo de M. Blue"><div><h3>M. Blue</h3></div></figure><figure class="member" style="margin:0"><img src="membre-6.jpg" alt="Photo de Fondio Saran"><div><h3>Fondio Saran</h3></div></figure></div>
+<section id="organigramme">
+  <h2>Organigramme du groupe</h2>
+  <p class="lead">Chaque membre a un rôle précis, pour que Les Élites avancent ensemble.</p>
+  <div class="org">
+    <div class="lvl"><figure class="pc"><img src="p-raoul.jpg" alt="Photo de Raoul F."><figcaption><h3>Raoul F.</h3><p class="role">Fondateur et responsable du groupe</p><p class="desc">Prend les décisions, attribue les rôles et valide les rencontres, les sorties et la participation aux événements.</p></figcaption></figure></div>
+    <div class="vl"></div>
+    <div class="lvl"><figure class="pc"><div class="ph">KA</div><figcaption><h3>KOUAKOU Ali</h3><p class="role">Coordinateur</p><p class="desc">Vérifie la disponibilité de chacun avant les rencontres, relance ceux qui ne répondent pas et transmet les informations au responsable.</p></figcaption></figure></div>
+    <div class="vl"></div>
+    <div class="members"><figure class="pc"><img src="p-douin.jpg" alt="Photo de DOUIN Cédric"><figcaption><h3>DOUIN Cédric</h3><p class="role">Correspondant de classe</p><p class="desc">Note les devoirs, les dates de contrôle et les annonces des professeurs, puis les transmet au groupe.</p></figcaption></figure><figure class="pc"><img src="p-alimatou.jpg" alt="Photo de COMPAORÉ Alimatou"><figcaption><h3>COMPAORÉ Alimatou</h3><p class="role">Responsable du diagnostic</p><p class="desc">Recueille les difficultés de chacun pour mieux cibler les exercices, les devoirs et les tests.</p></figcaption></figure><figure class="pc"><img src="p-christ.jpg" alt="Photo de KABRÉ Christ"><figcaption><h3>KABRÉ Christ</h3><p class="role">Rapporteur</p><p class="desc">Rédige le compte rendu de chaque rencontre : sujets traités, décisions et tâches à faire.</p></figcaption></figure><figure class="pc"><img src="p-saran.jpg" alt="Photo de FONDIO Saran"><figcaption><h3>FONDIO Saran</h3><p class="role">Trésorière</p><p class="desc">Gère l’argent du groupe (cotisations et dépenses) et tient les comptes.</p></figcaption></figure><figure class="pc"><img src="p-aziz.jpg" alt="Photo de SAMAKE Aziz"><figcaption><h3>SAMAKE Aziz</h3><p class="role">Responsable de l’image</p><p class="desc">Prend les photos et les vidéos des rencontres et garde les souvenirs du groupe.</p></figcaption></figure><figure class="pc"><img src="p-euphrasie.jpg" alt="Photo de BLEU Euphrasie"><figcaption><h3>BLEU Euphrasie</h3><p class="role">Responsable de la restauration</p><p class="desc">S’occupe de la nourriture et des boissons pendant les rencontres.</p></figcaption></figure><figure class="pc"><img src="p-olivier.jpg" alt="Photo de SEKONGO Olivier"><figcaption><h3>SEKONGO Olivier</h3><p class="role">Membre</p><p class="desc">Participe à toutes les activités du groupe.</p></figcaption></figure></div>
+  </div>
+</section>
+
+<section id="reconnaissance">
+  <h2>Reconnaissance officielle</h2>
+  <p class="lead">Le groupe est reconnu par la direction de l’Institut de Formation Sainte Marie (IFSM), campus d’Abobo Marahoué, pour l’année académique 2026-2027.</p>
+  <div class="card"><h3>Notre parrain</h3><p>Le professeur de Merise et bases de données suit le groupe et conseille les membres sur les cours.</p></div>
+  <div class="att">L’attestation de reconnaissance signée sera affichée ici.</div>
 </section>
 
 <section id="rejoindre">
@@ -129,7 +156,7 @@ footer{text-align:center;color:var(--muted);padding:3rem 1rem 2.5rem;font-size:.
 </main>
 <footer>© 2026 Les Élites, groupe d’étude BTS IDA</footer>
 <script>
-const B=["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"];
+const B=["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"];
 const b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
 async function tryCode(code){
  const base=await crypto.subtle.importKey("raw",new TextEncoder().encode(code),"PBKDF2",false,["deriveKey"]);
